@@ -8,13 +8,13 @@ Cite by Wiki Pedia:[wiki pedia](https://zh.wikipedia.org/wiki/DPLL%E7%AE%97%E6%B
 ---
 ## How does it work?
 1. If there is a clause only contains one bool unit a, just assign a=1 and delete all the clause have a. (If the clause only contains !a, assign a=0 and delete all the clause have !a)
-and- how to deal with !a or a in this rule?<br>
+and- how to deal with !a or an in this rule?<br>
 The answer is clear-just **delete this unit** as the opposite must be false.
 The sentence after this operation is equal to the previous one.
 2. Chose a unit L and-
- 1. Assign L=true, _delete all the !L unit and the clause contains L_(it remains question) and operate the first rule and the second one.
- 2. Assign L=false, do ...
+    1. Assign L=true, _delete all the !L unit and the clause contains L_(it remains question) and operate the first rule and the second one.
+    2. Assign L=false, do ...
 3. Operate the rule of 1 or 2, until...<br>
- 1. If only an empty clause left because of the delete action about the false unit, it proves this solution is unable to establish. Backward to the upper layer of judgement.
- 2. If there is no clause left in this sentence because all the clauses have true value in this solution, this solution is correct.
+    1. If only an empty clause left because of the delete action about the false unit, it proves this solution is unable to establish. Backward to the upper layer of judgement.
+    2. If there is no clause left in this sentence because all the clauses have true value in this solution, this solution is correct.
 
