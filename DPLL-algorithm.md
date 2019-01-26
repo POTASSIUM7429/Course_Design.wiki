@@ -21,6 +21,7 @@ The sentence after this operation is equal to the previous one.
 For example:<br>
 For a sentence, use DPLL to solve:<br>
 > ¬1∨2, ¬3∨4, ¬5∨¬6, 6∨¬5∨¬2
+
 The following is the processing flow:<br>
 ![The process](https://s2.ax1x.com/2019/01/26/kn7zsU.png)
 And more intuitive, the process can be shown as a search tree:<br>
