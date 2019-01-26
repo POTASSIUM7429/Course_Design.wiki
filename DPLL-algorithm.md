@@ -17,4 +17,12 @@ The sentence after this operation is equal to the previous one.
 3. Operate the rule of 1 or 2, until...<br>
     1. If only an empty clause left because of the delete action about the false unit, it proves this solution is unable to establish. Delete this step's solution and backward to the upper layer of judgement.
     2. If there is no clause left in this sentence because all the clauses have true value in this solution and been deleted, this solution is correct.
+---
+For example:<br>
+For a sentence, use DPLL to solve:<br>
+> ¬1∨2, ¬3∨4, ¬5∨¬6, 6∨¬5∨¬2
+The following is the processing flow:<br>
+![The process](https://s2.ax1x.com/2019/01/26/kn7zsU.png)
+And more intuitive, the process can be shown as a search tree:<br>
+![Search Tree](https://s2.ax1x.com/2019/01/26/knHJQf.png)
 
