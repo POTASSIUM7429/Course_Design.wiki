@@ -30,3 +30,14 @@ And more intuitive, the process can be shown as a search tree:<br>
 
 ![Search Tree](https://s2.ax1x.com/2019/01/26/knHJQf.png)
 
+And as they require a non-recursive algorithm to solve (why do they say so? ), it's necessary to clarify what is **backtracking**<br>
+---
+## BACKTRACKING
+> 對於某些計算問題而言，回溯法是一種可以找出所有（或一部分）解的一般性算法，尤其適用於約束滿足問題（在解決約束滿足問題時，我們逐步構造更多的候選解，並且在確定某一部分候選解不可能補全成正確解之後放棄繼續搜索這個部分候選解本身及其可以拓展出的子候選解，轉而測試其他的部分候選解）。
+> 在經典的教科書中，八皇后問題展示了回溯法的用例。 （八皇后問題是在標準國際象棋棋盤中尋找八個皇后的所有分佈，使得沒有一個皇后能攻擊到另外一個。）
+> 回溯法採用試錯的思想，它嘗試分步的去解決一個問題。在分步解決問題的過程中，當它通過嘗試發現現有的分步答案不能得到有效的正確的解答的時候，它將取消上一步甚至是上幾步的計算，再通過其它的可能的分步解答再次嘗試尋找問題的答案。回溯法通常用最簡單的遞歸方法來實現，在反復重复上述的步驟後可能出現兩種情況：
+> 找到一個可能存在的正確的答案
+> 在嘗試了所有可能的分步方法後宣告該問題沒有答案
+Citied from Wiki pedia[Wiki site](https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%BA%AF%E6%B3%95)
+---
+And the algorithm destructures of non-recursive backtracking is the following:
