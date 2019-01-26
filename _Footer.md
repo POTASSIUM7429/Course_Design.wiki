@@ -1,2 +1,2 @@
 ---
-Written & Coded by potassium
+Written & Coded by POTASSIUM
