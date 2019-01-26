@@ -30,6 +30,9 @@ And more intuitive, the process can be shown as a search tree:<br>
 
 ![Search Tree](https://s2.ax1x.com/2019/01/26/knHJQf.png)
 
+It's clear to see the search tree is an ordinary binary tree.
+(Remove single clause: Single child; Assign and delete units: double children) 
+All the process to solve the question is a Traversing process. 
 And as they require a non-recursive algorithm to solve (why do they say so? ), it's necessary to clarify what is **backtracking**<br>
 ---
 ## BACKTRACKING
@@ -40,4 +43,24 @@ And as they require a non-recursive algorithm to solve (why do they say so? ), i
 > 在嘗試了所有可能的分步方法後宣告該問題沒有答案
 Citied from Wiki pedia[Wiki site](https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%BA%AF%E6%B3%95)
 ---
-And the algorithm destructures of non-recursive backtracking is the following:
+And because search tree in this question is a binary tree, the algorithm destructures of non-recursive backtracking is the following:
+1. create a stack bigger than the number of the clause.
+2. Push the root into the stack.
+3. Pop the root and visit(operate).
+4. Push the **right** and the **left** node in order(if do have) 
+5. Pop the top of the stack and visit(operate)
+6. Loop 4 and 5 until there is no child (leaf node)
+7. Pop the top of the stack and visit(operate)
+8. Loop...
+9. Until stack is empty
+
+And the process can exit in any leaf node, so a stack clean function should be written.
+---
+## Appendix
+There is an interesting blog seems to provide a new view, maybe it can be a reference.
+[http://ycchenpub.blogspot.com/2008/10/dpll.html](http://ycchenpub.blogspot.com/2008/10/dpll.html)
+---
+## Reference
+[数据结构与算法（一）：二叉树的非递归遍历](https://zhuanlan.zhihu.com/p/34520483)
+[递归转非递归的思路和例子](http://blog.51cto.com/cnn237111/1241956)
+
