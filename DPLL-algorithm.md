@@ -57,10 +57,11 @@ And because search tree in this question is a binary tree, the algorithm destruc
 And the process can exit in any leaf node, so a stack clean function should be written.
 ---
 ## Appendix
+
 There is an interesting blog seems to provide a new view, maybe it can be a reference.
 [http://ycchenpub.blogspot.com/2008/10/dpll.html](http://ycchenpub.blogspot.com/2008/10/dpll.html)
 ---
 ## Reference
-[数据结构与算法（一）：二叉树的非递归遍历](https://zhuanlan.zhihu.com/p/34520483)
+[数据结构与算法（一）：二叉树的非递归遍历](https://zhuanlan.zhihu.com/p/34520483)<br>
 [递归转非递归的思路和例子](http://blog.51cto.com/cnn237111/1241956)
 
