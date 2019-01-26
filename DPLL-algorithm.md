@@ -23,7 +23,10 @@ For a sentence, use DPLL to solve:<br>
 > ¬1∨2, ¬3∨4, ¬5∨¬6, 6∨¬5∨¬2
 <br>
 The following is the processing flow:<br>
+
 ![The process](https://s2.ax1x.com/2019/01/26/kn7zsU.png)
+<br>
 And more intuitive, the process can be shown as a search tree:<br>
+
 ![Search Tree](https://s2.ax1x.com/2019/01/26/knHJQf.png)
 
