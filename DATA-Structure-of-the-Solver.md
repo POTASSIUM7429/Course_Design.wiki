@@ -13,8 +13,8 @@ Since the number of arguments and the number of clauses in each CNF formula may 
 ![Chain structure](https://s2.ax1x.com/2019/01/27/kuswQI.png)
 ---
 ### Matrix(√)
-Use a matrix to store CNF document.
-Size: (Number of clause)*(Number of unit)
-Identification Solution: -1=false 0=not exist 1=true
-Root pointer points to the Matrix[0][0]
+- Use a matrix to store CNF document.
+- Size: (Number of clauses)*(Number of the unit)
+- Identification Solution: -1=false 0=not exist 1=true
+- Root pointer points to the Matrix[0][0]
 
