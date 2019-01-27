@@ -2,13 +2,13 @@
 ## project I SAT question solver
 ---
 - What is SAT?<br>
-ref: 
+https://github.com/POTASSIUM7429/Course_Design/wiki/SAT-Question
 - How to ...?<br>
-ref:
+https://github.com/POTASSIUM7429/Course_Design/wiki/DPLL-algorithm
 - Requirement:<br>
-
+https://github.com/POTASSIUM7429/Course_Design/wiki/Design-Requirement
 - Solution:<br>
-1. Data struction:<br>
-2. Program overall architecture:<br>
+1. Data struction:<br>https://github.com/POTASSIUM7429/Course_Design/wiki/DATA-Structure-of-the-Solver
+2. Program overall architecture:<br>https://github.com/POTASSIUM7429/Course_Design/wiki/DATA-Structure-of-the-Solver
 
 - Appendix
