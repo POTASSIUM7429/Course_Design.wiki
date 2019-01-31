@@ -13,6 +13,7 @@ But because the following modules are still coding, this module is unfinished an
 > 0 0 0 0 0 0 0 0
 > 62235 0 0 177348 0 0 0 0
 etc. 
+---
 So in order to avoid this unknown problem, I had to manually initialize memory. Like this:
 `for(i=0;i<clauses;i++)`
 `{`
