@@ -10,11 +10,11 @@ But because the following modules are still coding, this module is unfinished an
 1. This part is much more complex than Module II. 
 2. The first problem is the read process of the "p line". It contained the information about the number of clauses and the units. In other words, these decide the size of the matrix. 
 3. The second fatal problem is the memset function invalid randomly. By testing, when the matrix's size reaches a level(at least smaller than two function test file), the memset function may invalid randomly. Like this:
-> 0 0 0 0 0 0 0 0
-> 62235 0 0 177348 0 0 0 0
+> 0 0 0 0 0 0 0 0<br>
+> 62235 0 0 177348 0 0 0 0<br>
 etc. 
 ---
-So in order to avoid this unknown problem, I had to manually initialize memory. Like this:
+So in order to avoid this unknown problem, I had to manually initialize memory. Like this:<br>
 `for(i=0;i<clauses;i++)`
 `{`
     `... ...`
