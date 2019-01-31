@@ -14,7 +14,8 @@ But because the following modules are still coding, this module is unfinished an
 > 62235 0 0 177348 0 0 0 0<br>
 etc. 
 ---
-So in order to avoid this unknown problem, I had to manually initialize memory. Like this:<br>
+So in order to avoid this unknown problem, I had to manually initialize memory. Like this:
+<br>
 `for(i=0;i<clauses;i++)`
 `{`
     `... ...`
@@ -24,6 +25,7 @@ So in order to avoid this unknown problem, I had to manually initialize memory. 
         `}`
     `... ...`
 `}`
+
 The problem solved Inexplicably. Maybe I made some mistake when malloc the memory? Only God knows.
 4. This fatal problem occurred with the problem(bug)2. The memory conflicted while writing flag in the matrix. Maybe it came because of the misuse of the pointer to reach the address.
 The problem disappeared when using labels to reach the place to write in the flag. So maybe it's necessary to review the knowledge of the double pointer...
