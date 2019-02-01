@@ -35,3 +35,25 @@ The problem disappeared when using labels to reach the place to write in the fla
 ---
 Now all the modules above have been debugged and secured about their safety, integrity and stability. The next step is the core module - DPLL module. It's sure that more problem will appear... which may take lots of time and patient. Good luck to me.
 2019/01/31
+---
+## Log in 2/1
+When it goes to the core module, DPLL module, things go difficult. The biggest problem now is how to start. Today I write the scan single clause function. And... Really troublesome.<br>
+I came up with some incomplete steps, in order to avoid forgetting, I'd better write down now.
+```
+Root;
+scan single and save in node until no single clause left;
+Assign first unassigned unit as 1;//Temporily
+Search this unit and Remove pos clause and neg unit;//Perform a column main sequence traversal here
+scan Single until...
+```
+Wait, how to distinguish REMOVE and DELETE?
+An idea is when remove, assign all data in this clause in 255.
+And delete, just Assign this unit into 0.
+So, let's continue.
+```
+...
+until all the matrix is 255 OR A clause is all 0.
+```
+The rest of them will be written tomorrow.<br>
+2/1
+
