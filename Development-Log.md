@@ -58,4 +58,54 @@ The rest of them will be written tomorrow.<br>
 2/1
 ---
 ## Log in 2/2
+Today try to analysis the Core part again. Of course, it's difficult.<br>
+But some progress seems to happen. Here is the computer-like process of the example sentence.<br>
+> ¬1∨2, ¬3∨4, ¬5∨¬6, 6∨¬5∨¬2
+- Single clause's operation means assign all the Line 255
+- Assignment's operation means to assign the Lines related to the pos unit 255 and assign neg unit 0.
+
+1. Push root into the stack.
+2. Pop root and do nothing.//If it's necessary?
+3. scan_single failed(no single clause)
+4. Create TWO assignment node 1=T/1=F
+5. Push 1=F, then push 1=T
+6. Pop and operate
+
+7. Scan success 
+8. Create A single node 2=T
+9. Push, pop and operate//Or, operate directly?
+
+10. Scan failed
+11. Create TWO assignment node 3=T/3=F
+12. Push 3=F, then push 3=T
+13. Pop and operate
+
+14. Scan success
+15. Create A single node 4=T
+16. Push, pop, operate
+
+17. Scan failed
+18. Create TWO assignment node 5=T/5=F
+19. Push 5=F, then push 5=T
+20. Pop and operate
+
+21. Scan success
+22. Create A single node 6=T
+23. Push, pop, operate
+
+24. At this time the solution space is full(TTTTF).
+25. Check: 00000Line found
+
+26. Pop Assignment Node 5=F
+27. Operate
+28. All the matrix assigned 255.
+29. Return success
+30. End
+
+It seems clear when the procession ends. But there are still some problems exist:
+- When to scan and find 0000Line?
+- When to scan and find 255Matrix?
+- How to reverse the matrix situation when Another brunch has been loaded? Or save A copy of matrix?
+- How to judge the solution space is good enough to return? Especially in this sentence, when 255matrix appears, the solution space is still incomplete.
+Obviously, these questions are hard to solve. But whatever, let's call it today.
 
