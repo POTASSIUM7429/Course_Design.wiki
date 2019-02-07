@@ -103,9 +103,11 @@ But some progress seems to happen. Here is the computer-like process of the exam
 30. End
 
 It seems clear when the procession ends. But there are still some problems exist:
-- When to scan and find 0000Line?
-- When to scan and find 255Matrix?
+- When to scan and find 0000 Line?
+- When to scan and find 255 Matrix?
 - How to reverse the matrix situation when Another brunch has been loaded? Or save A copy of matrix?
-- How to judge the solution space is good enough to return? Especially in this sentence, when 255matrix appears, the solution space is still incomplete.
+- How to judge the solution space is good enough to return? Especially in this sentence, when 255 matrix appears, the solution space is still incomplete.
 Obviously, these questions are hard to solve. But whatever, let's call it today.
+## Log in 2/7
+It seems that things have some interesting changes. Suggested to use a link list with three-pointers, one to up, two to down. Maybe I need to adjust my data structure design.
 
