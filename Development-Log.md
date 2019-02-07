@@ -110,4 +110,6 @@ It seems clear when the procession ends. But there are still some problems exist
 Obviously, these questions are hard to solve. But whatever, let's call it today.
 ## Log in 2/7
 It seems that things have some interesting changes. Suggested to use a link list with three-pointers, one to up, two to down. Maybe I need to adjust my data structure design.
+<br>
+Write two basic functions: to detect if the matrix comes to the end and to operate the matrix. It's clear that the parent pointer should be used in the data structure. And the matirx should be contained in the struct. That's what I get today via the communication.
 
