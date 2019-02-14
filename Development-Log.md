@@ -54,8 +54,6 @@ So, let's continue.
 ...
 until all the matrix is 255 OR A clause is all 0.
 ```
-The rest of them will be written tomorrow.<br>
-2/1
 ---
 ## Log in 2/2
 Today try to analysis the Core part again. Of course, it's difficult.<br>
@@ -111,5 +109,7 @@ Obviously, these questions are hard to solve. But whatever, let's call it today.
 ## Log in 2/7
 It seems that things have some interesting changes. Suggested to use a link list with three-pointers, one to up, two to down. Maybe I need to adjust my data structure design.
 <br>
-Write two basic functions: to detect if the matrix comes to the end and to operate the matrix. It's clear that the parent pointer should be used in the data structure. And the matirx should be contained in the struct. That's what I get today via the communication.
-
+Write two basic functions: to detect if the matrix comes to the end and to operate the matrix. It's clear that the parent pointer should be used in the data structure. And the matrix should be contained in the struct. That's what I get today via the communication.
+## Log in 2/14
+In these days I thought about the process of DPLL. Today I started the third version of this.
+The complete page will be updated once is passes the light test.
