@@ -113,3 +113,5 @@ Write two basic functions: to detect if the matrix comes to the end and to opera
 ## Log in 2/14
 In these days I thought about the process of DPLL. Today I started the third version of this.
 The complete page will be updated once is passes the light test.
+## Log in 2/18
+The DPLL has finished. Debuging...
