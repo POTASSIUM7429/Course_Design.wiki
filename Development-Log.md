@@ -120,6 +120,8 @@ It seems the program uses too large space. So maybe I need to change the structu
 I think it should be like this:
 
 0|1|2|...|
+|---|---|---|---|
 flag|data|data...|
+
 So, the first digit in each row should be used as a flag to show if this clause was removed. It may decrease the This may reduce the number of operations matrix and avoid abusing the memory.
 Let's do this!
