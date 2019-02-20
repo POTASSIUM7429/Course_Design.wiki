@@ -8,7 +8,7 @@ But because the following modules are still coding, this module is unfinished an
 3. The full path will return to the main console after the function. 
 ## Module III File read and Data loading
 1. This part is much more complex than Module II. 
-2. The first problem is the read process of the "p line". It contained the information about the number of clauses and the units. In other words, these decide the size of the matrix. 
+2. The first problem is the read process of the "p line". It contained information about the number of clauses and the units. In other words, these decide the size of the matrix. 
 3. The second fatal problem is the memset function invalid randomly. By testing, when the matrix's size reaches a level(at least smaller than two function test file), the memset function may invalid randomly. Like this:
 
 > 0 0 0 0 0 0 0 0<br>
@@ -112,6 +112,13 @@ It seems that things have some interesting changes. Suggested to use a link list
 Write two basic functions: to detect if the matrix comes to the end and to operate the matrix. It's clear that the parent pointer should be used in the data structure. And the matrix should be contained in the struct. That's what I get today via the communication.
 ## Log in 2/14
 In these days I thought about the process of DPLL. Today I started the third version of this.
-The complete page will be updated once is passes the light test.
+The complete page will be updated once it passes the light test.
 ## Log in 2/18
-The DPLL has finished. Debuging...
+The DPLL has finished. Debugging...
+## Log in 2/20
+It seems the program uses too large space. So maybe I need to change the structure of the structure of the matrix.
+I think it should be like this:
+0|1|2|...|
+flag|data|data...|
+So, the first digit in each row should be used as a flag to show if this clause was removed. It may decrease the This may reduce the number of operations matrix and avoid abusing the memory.
+Let's do this!
