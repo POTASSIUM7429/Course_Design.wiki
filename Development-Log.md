@@ -125,3 +125,6 @@ flag|data|data...|
 
 So, the first digit in each row should be used as a flag to show if this clause was removed. It may decrease the This may reduce the number of operations matrix and avoid abusing the memory.
 Let's do this!
+## Log in 2/25
+Finish solving a lot of bugs including Memory access conflict and so on.
+Still processing...
