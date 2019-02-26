@@ -128,3 +128,6 @@ Let's do this!
 ## Log in 2/25
 Finish solving a lot of bugs including Memory access conflict and so on.
 Still processing...
+## Log in 2/26
+Today Improved the program, make sure it takes less time than before, from 50%, even 80%. Though the solution may be not the same, it works.
+Tonight try to clear how to translate sodoku to sat.
