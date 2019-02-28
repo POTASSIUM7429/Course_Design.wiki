@@ -131,3 +131,6 @@ Still processing...
 ## Log in 2/26
 Today Improved the program, make sure it takes less time than before, from 50%, even 80%. Though the solution may be not the same, it works.
 Tonight try to clear how to translate sodoku to sat.
+## Log in 2/28
+Finished sudoku yesterday. It seemed complicated but finally made it. But now there are some problems exist. So it still needs a further fix before writing the report.
+Details will update in SUDOKU page.
