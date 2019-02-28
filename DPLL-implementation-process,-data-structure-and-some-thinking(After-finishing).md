@@ -44,9 +44,9 @@ I will explain by a picture with Some entries.
 2. Operation Process: 
 
    1.  Scan the focused column;
-       	2.  If equal to the single clause's unit's value,  operate REMOVE process.
-       	3.  If the opposite, operate DELETE process.
-       	4.  If 0, skip.
+   2.  If equal to the single clause's unit's value,  operate REMOVE process.
+   3.  If the opposite, operate DELETE process.
+   4.  If 0, skip.
 
    - REMOVE: Assign the flag digit as 1(REMOVED)
    - DELETE: Assign the focus unit's digit  0
@@ -58,7 +58,7 @@ I will explain by a picture with Some entries.
 
 4. See 2.2
 
-   - What needs to be mentioned is, here I plan to prepare for the negative node and push to the stack, and assign and operate the positive node.
+   - What needs to be mentioned is, here I plan to prepare for the negative node and push to the stack and assign and operate the positive node.
 
 5. The judgement stage will output 3 values:
 
